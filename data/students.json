@@ -20,7 +20,7 @@
       "digitalTitle": "Aisling",
       "digitalUrl": "digital/15freund/freund.html",
       "thesisPath": "15freund/",
-      "backgroundImage": "2",
+      "backgroundImage": "15freund",
       "website": "https://www.bexfreund.com"
     },
     {
@@ -32,7 +32,7 @@
       "digitalTitle": "Morning Melody",
       "digitalUrl": "digital/15guillory/guillory.html",
       "thesisPath": "15guillory/",
-      "backgroundImage": "1",
+      "backgroundImage": "15guillory",
       "website": "https://www.instagram.com/ashleyrguillory/"
     },
     {
@@ -55,7 +55,7 @@
       "digitalTitle": "Night Driving",
       "digitalUrl": "digital/15kobabe/kobabe.html",
       "thesisPath": "15kobabe/",
-      "backgroundImage": "3",
+      "backgroundImage": "15kobabe",
       "website": "https://redgoldsparkspress.com"
     },
     {
@@ -99,7 +99,7 @@
       "digitalTitle": "I Went on a Walk and I Saw a Snake",
       "digitalUrl": "digital/15white/white.html",
       "thesisPath": "15white/",
-      "backgroundImage": "4",
+      "backgroundImage": "15white",
       "website": "https://www.joshwhite.me"
     },
     {
@@ -122,7 +122,7 @@
       "digitalTitle": "This Will All End in Flames",
       "digitalUrl": "digital/16bitinis/comics.html",
       "thesisPath": "16bitinis/",
-      "backgroundImage": "5",
+      "backgroundImage": "16bitinis",
       "website": "https://ryanvbitinis.com"
     },
     {
@@ -134,7 +134,7 @@
       "digitalTitle": "The Experience of Many Lifetimes",
       "digitalUrl": "digital/16cheungmiaw/kayan_cover.html",
       "thesisPath": "16cheungmiaw/",
-      "backgroundImage": "6",
+      "backgroundImage": "16cheungmiaw",
       "website": "https://kayancheung.tumblr.com"
     },
     {
@@ -168,7 +168,7 @@
       "digitalTitle": "Death",
       "digitalUrl": "digital/16inoue/home.html",
       "thesisPath": "16inoue/",
-      "backgroundImage": "7"
+      "backgroundImage": "16inoue"
     },
     {
       "displayName": "Cordelia McGee-Tubb",
@@ -179,7 +179,7 @@
       "digitalTitle": "Brocedurally Generated",
       "digitalUrl": "digital/16mcgeetubb/index.html",
       "thesisPath": "16mcgeetubb/",
-      "backgroundImage": "8",
+      "backgroundImage": "16mcgeetubb",
       "website": "https://www.cordeliadillon.com"
     },
     {
@@ -202,7 +202,7 @@
       "digitalTitle": "The Crystal Ball",
       "digitalUrl": "digital/16olson/pg1.html",
       "thesisPath": "16olson/",
-      "backgroundImage": "9",
+      "backgroundImage": "16olson",
       "website": "https://www.instagram.com/annakoak/"
     },
     {
@@ -247,7 +247,7 @@
       "digitalTitle": "Snack Time",
       "digitalUrl": "digital/16williams/comics.html",
       "thesisPath": "16williams/",
-      "backgroundImage": "10",
+      "backgroundImage": "16williams",
       "website": "https://lnwilliams.com"
     },
 
@@ -264,7 +264,7 @@
       "digitalTitle": "The Key & Cup",
       "digitalUrl": "digital/17bain/index.html",
       "thesisPath": "17bain/",
-      "backgroundImage": "11",
+      "backgroundImage": "17bain",
       "website": "https://trismorrigan.com"
     },
     {
@@ -276,7 +276,7 @@
       "digitalTitle": "Spex",
       "digitalUrl": "digital/17bishop/index.html",
       "thesisPath": "17bishop/",
-      "backgroundImage": "12",
+      "backgroundImage": "17bishop",
       "website": "http://www.errorbar.net"
     },
     {
@@ -288,7 +288,7 @@
       "digitalTitle": "Skinhead Mixtape",
       "digitalUrl": "digital/17campbell/index.html",
       "thesisPath": "17campbell/",
-      "backgroundImage": "13",
+      "backgroundImage": "17campbell",
       "website": "http://www.cmcampbellart.com"
     },
     {
@@ -311,7 +311,7 @@
       "digitalTitle": "Dungeon Dude: Quest for the Golden Duck",
       "digitalUrl": "digital/17gainey/index.html",
       "thesisPath": "17gainey/",
-      "backgroundImage": "14",
+      "backgroundImage": "17gainey",
       "website": "https://www.instagram.com/gaineygraphics/"
     },
     {
@@ -323,7 +323,7 @@
       "digitalTitle": "Look Beneath",
       "digitalUrl": "digital/17lay/index.html",
       "thesisPath": "17lay/",
-      "backgroundImage": "15",
+      "backgroundImage": "17lay",
       "website": "https://www.patricklaycomics.com"
     },
     {
@@ -1422,6 +1422,157 @@
       "digitalTitle": "EXILED",
       "digitalUrl": "https://readymag.website/u1131165582/5703583/",
       "website": "https://riverviccoart.com/"
+    },
+
+
+
+    
+    
+    {
+    "displayName": "Aida Irving",
+    "slug": "26irving",
+    "year": "2026",
+    "thesisPages": 10,
+    "thesisTitle": "The Bull's Tale",
+    "thesisPath": "26irving/",
+    "digitalTitle": "Abbess",
+    "digitalUrl": "https://aidaatymtaeva.xyz/abbess/",
+    "website": "https://aidaatymtaeva.xyz"
+    },
+    {
+    "displayName": "Jiahui Zou",
+    "slug": "26zou",
+    "year": "2026",
+    "thesisPages": 10,
+    "thesisTitle": "Where the cracks glow",
+    "thesisPath": "26zou/",
+    "digitalTitle": "Windfall in the Fog",
+    "digitalUrl": "https://readymag.website/u2136930795/6456098/",
+    "website": "https://www.instagram.com/jiahui.illustration422/"
+    },
+    {
+    "displayName": "Layia Bolden",
+    "slug": "26bolden",
+    "year": "2026",
+    "thesisPages": 19,
+    "thesisTitle": "Lovelorn",
+    "thesisPath": "26bolden/",
+    "digitalTitle": "Fun whimsically drawn title",
+    "digitalUrl": "https://readymag.website/u4253507966/6462230/",
+    "website": "https://www.instagram.com/pixie.writes/"
+    },
+    {
+    "displayName": "Lee Dean",
+    "slug": "26dean",
+    "year": "2026",
+    "thesisPages": 15,
+    "thesisTitle": "Passing Through",
+    "thesisPath": "26dean/",
+    "digitalTitle": "Pastures of Plenty",
+    "digitalUrl": "https://readymag.website/u1732868804/6454439/",
+    "website": "https://leedeancomics.com/"
+    },
+    {
+    "displayName": "Mehedi Haque",
+    "slug": "26haque",
+    "year": "2026",
+    "thesisPages": 20,
+    "thesisTitle": "The Pen & the Dog",
+    "thesisPath": "2626haque/",
+    "digitalTitle": "Dino-Tuti and Shadowsaur",
+    "digitalUrl": "https://readymag.website/6456093/",
+    "website": "https://www.instagram.com/mehedi.haque.cartoons/"
+    },
+    {
+    "displayName": "Momo Mao",
+    "slug": "26mao",
+    "year": "2026",
+    "thesisPages": 12,
+    "thesisTitle": "Wawa Song: Roots & Ripples",
+    "thesisPath": "26mao/",
+    "digitalTitle": "Kyoto Garden",
+    "digitalUrl": "https://readymag.website/u56791314/6454427/",
+    "website": "https://www.instagram.com/momomaoart/"
+    },
+    {
+    "displayName": "Nathan Van Lare",
+    "slug": "26van-lare",
+    "year": "2026",
+    "thesisPages": 12,
+    "thesisTitle": "Tony’s Toon-i-Verse",
+    "thesisPath": "26van-lare/",
+    "digitalTitle": "Tony Creation Lab",
+    "digitalUrl": "https://readymag.website/u280681190/6480456/",
+    "website": "https://tonystooniverse.com/start-here"
+    },
+    
+    {
+    "displayName": "Sam Leagre",
+    "slug": "26leagre",
+    "year": "2026",
+    "thesisPages": 15,
+    "thesisTitle": "Prophesy, oh, Prophecy!",
+    "thesisPath": "26leagre/",
+    "digitalTitle": "Woman Seeking Blood",
+    "digitalUrl": "https://readymag.website/u1789245448/6470786/",
+    "website": "https://www.instagram.com/romohasit/"
+    },
+    {
+    "displayName": "Shylord",
+    "slug": "26shylord",
+    "year": "2026",
+    "thesisPages": 16,
+    "thesisTitle": "Phobia",
+    "thesisPath": "26shylord/",
+    "digitalTitle": "Jump!!!!",
+    "digitalUrl": "https://readymag.website/u1779701539/6454437/",
+    "website": "https://www.webtoons.com/en/canvas/handyman/list?title_no=825638&readingLanguageCode=en"
+    },
+    
+    {
+    "displayName": "Sparaboom",
+    "slug": "26sparaboom",
+    "year": "2026",
+    "thesisPages": 11,
+    "thesisTitle": "Nowhere to Go!",
+    "thesisPath": "26sparaboom/",
+    "digitalTitle": "Divis Stroll",
+    "digitalUrl": "https://readymag.website/u3149704365/6480457/",
+    "website": "https://www.instagram.com/sparaboom/"
+    },
+    
+    {
+    "displayName": "Tom Scott",
+    "slug": "26scott",
+    "year": "2026",
+    "thesisPages": 16,
+    "thesisTitle": "The Butterfly Loop",
+    "thesisPath": "26scott/",
+    "digitalTitle": "In Search of Jello Lost",
+    "digitalUrl": "https://readymag.website/u889110709/6474886/",
+    "website": "https://www.instagram.com/tomredux/"
+    },
+    {
+    "displayName": "Vineep Brar",
+    "slug": "26brar",
+    "year": "2026",
+    "thesisPages": 17,
+    "thesisTitle": "Mance Party",
+    "thesisPath": "26brar/",
+    "digitalTitle": "When Three Became Two",
+    "digitalUrl": "https://readymag.website/u2776300110/when-three-became-two",
+    "website": "https://dcffee.carrd.co/"
+    },
+    
+    {
+    "displayName": "7999",
+    "slug": "26-7999",
+    "year": "2026",
+    "thesisPages": 10,
+    "thesisTitle": "Guidance",
+    "thesisPath": "26-7999/",
+    "digitalTitle": "undecided",
+    "digitalUrl": "https://readymag.website/u1557981451/6477457/"
     }
   ]
 }
